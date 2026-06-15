@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\inters\\configsystem.h.obj",
+            "outputs": [
+                "C:\\Users\\rafal\\Desktop\\lain.lol\\lain.lol\\lain\\x64\\inters\\vc143.pdb",
+                "x64\\inters\\",
+                "C:\\Users\\rafal\\Desktop\\lain.lol\\lain.lol\\lain\\x64\\inters\\configsystem.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "util\\config\\configsystem.h",
+                    "source-path": "c:\\users\\rafal\\desktop\\lain.lol\\lain.lol\\lain\\util\\config\\configsystem.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

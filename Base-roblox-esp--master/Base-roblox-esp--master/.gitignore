@@ -1,0 +1,16 @@
+# Ignore Visual Studio build outputs and temp files
+.vs/
+x64/
+RobloxRivalsBest/x64/
+*.user
+*.db
+*.ipch
+*.log
+*.tlog
+*.lastbuildstate
+*.recipe
+*.ilk
+*.pdb
+*.obj
+*.iobj
+*.ipdb

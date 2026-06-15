@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\inters\\configsystem.obj",
+            "outputs": [
+                "x64\\inters\\configsystem.h_39744996EF80A9FB.ifc.dt.module.json",
+                "x64\\inters\\configsystem.h_39744996EF80A9FB.ifc.dt.d.json",
+                "x64\\inters\\configsystem.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\rafal\\Desktop\\Centrum\\Centrum\\util\\config\\configsystem.h",
+                    "source-path": "c:\\users\\rafal\\desktop\\centrum\\centrum\\util\\config\\configsystem.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

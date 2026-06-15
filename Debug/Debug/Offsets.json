@@ -1,0 +1,25 @@
+{
+  "Offsets": {
+    "FakeDataModelPointer": "78cf1d8",
+    "FakeDataModelToDataModel": "1d0",
+    "Name": "b0",
+    "ClassDescriptor": "18",
+    "ClassDescriptorToClassName": "8",
+    "Children": "78",
+    "ChildrenEnd": "8",
+    "VisualEnginePointer": "7fed100",
+    "ViewMatrix": "150",
+    "LocalPlayer": "138",
+    "ModelInstance": "3a8",
+    "Team": "2b0",
+    "Primitive": "148",
+    "PartSize": "1b8",
+    "Position": "ec",
+    "HipHeight": "1a0",
+    "Velocity": "f8",
+    "UserId": "2d8",
+    "Health": "194",
+    "MaxHealth": "1b4",
+    "CFrame": "c8"
+  }
+}

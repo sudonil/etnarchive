@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\inters\\configsystem.obj",
+            "outputs": [
+                "x64\\inters\\configsystem.h_4B74981597FAB943.ifc.dt.module.json",
+                "x64\\inters\\configsystem.h_4B74981597FAB943.ifc.dt.d.json",
+                "x64\\inters\\configsystem.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\xmls\\Desktop\\all staff\\roblox staff\\externals src\\lain.lol\\lain\\util\\config\\configsystem.h",
+                    "source-path": "c:\\users\\xmls\\desktop\\all staff\\roblox staff\\externals src\\lain.lol\\lain\\util\\config\\configsystem.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

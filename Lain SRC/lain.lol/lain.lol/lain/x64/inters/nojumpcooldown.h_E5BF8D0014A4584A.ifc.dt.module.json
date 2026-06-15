@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\inters\\nojumpcooldown.obj",
+            "outputs": [
+                "x64\\inters\\nojumpcooldown.h_E5BF8D0014A4584A.ifc.dt.module.json",
+                "x64\\inters\\nojumpcooldown.h_E5BF8D0014A4584A.ifc.dt.d.json",
+                "x64\\inters\\nojumpcooldown.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\rafal\\Desktop\\lain.lol\\lain.lol\\lain\\features\\misc\\modules\\nojumpcooldown.h",
+                    "source-path": "c:\\users\\rafal\\desktop\\lain.lol\\lain.lol\\lain\\features\\misc\\modules\\nojumpcooldown.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\inters\\hook.obj",
+            "outputs": [
+                "x64\\inters\\hook.h_5064A0E1384C08D5.ifc.dt.module.json",
+                "x64\\inters\\hook.h_5064A0E1384C08D5.ifc.dt.d.json",
+                "x64\\inters\\hook.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\lords\\Downloads\\Centrum\\Centrum\\features\\hook.h",
+                    "source-path": "c:\\users\\lords\\downloads\\centrum\\centrum\\features\\hook.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

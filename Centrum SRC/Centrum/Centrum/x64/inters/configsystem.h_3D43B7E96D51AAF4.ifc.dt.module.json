@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\inters\\configsystem.obj",
+            "outputs": [
+                "x64\\inters\\configsystem.h_3D43B7E96D51AAF4.ifc.dt.module.json",
+                "x64\\inters\\configsystem.h_3D43B7E96D51AAF4.ifc.dt.d.json",
+                "x64\\inters\\configsystem.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\lords\\Downloads\\Centrum\\Centrum\\util\\config\\configsystem.h",
+                    "source-path": "c:\\users\\lords\\downloads\\centrum\\centrum\\util\\config\\configsystem.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}

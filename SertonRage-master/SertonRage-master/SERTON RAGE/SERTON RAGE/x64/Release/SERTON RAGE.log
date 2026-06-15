@@ -1,0 +1,13 @@
+﻿  cache.cpp
+  aimbot.cpp
+  esp.cpp
+  misc.cpp
+  main.cpp
+  menu.cpp
+  overlay.cpp
+  Generating code
+  6 of 2335 functions ( 0.3%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    37 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  SERTON RAGE.vcxproj -> C:\Users\Luuk van den Hout\Desktop\Roblox SERTON\SERTON RAGE\x64\Release\SERTON RAGE.exe

@@ -1,0 +1,22 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\inters\\nojumpcooldown.obj",
+            "outputs": [
+                "x64\\inters\\nojumpcooldown.h_ECD9A4553827A034.ifc.dt.module.json",
+                "x64\\inters\\nojumpcooldown.h_ECD9A4553827A034.ifc.dt.d.json",
+                "x64\\inters\\nojumpcooldown.h.ifc"
+            ],
+            "provides": [
+                {
+                    "logical-name": "C:\\Users\\xmls\\Desktop\\all staff\\roblox staff\\externals src\\lain.lol\\lain\\features\\misc\\modules\\nojumpcooldown.h",
+                    "source-path": "c:\\users\\xmls\\desktop\\all staff\\roblox staff\\externals src\\lain.lol\\lain\\features\\misc\\modules\\nojumpcooldown.h",
+                    "lookup-method": "absolute"
+                }
+            ],
+            "requires": []
+        }
+    ]
+}
